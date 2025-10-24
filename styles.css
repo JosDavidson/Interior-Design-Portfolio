@@ -1,0 +1,111 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    background-color: #333;
+    color: white;
+    padding: 10px 0;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    padding: 0;
+}
+
+nav ul {
+    display: flex;
+    list-style-type: none;
+    margin: 5;
+    padding: 0;
+}
+
+nav li {
+    margin: 0;
+    padding: 0;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 10px 15px;
+    border-radius: 20px;
+    transition: background-color 0.3s;
+}
+
+nav a:hover {
+    background-color: #555;
+}
+
+h1 {
+    text-align: center;
+    margin: 20px 0;
+}
+
+.landing {
+    position: relative;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: rgb(255, 255, 255);
+    overflow: hidden;
+}
+
+.landing::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-image: url('https://img.freepik.com/free-photo/modern-living-room-style_53876-144814.jpg');
+    background-size: cover;
+    background-position: center;
+    filter: blur(3px) brightness(0.5);
+    z-index: 0;
+}
+
+.landing > * {
+    position: relative;
+    z-index: 1;
+}
+
+.form-group {
+    align-items: center;
+    text-align: center;
+    max-width: 400px;
+    margin: 20px auto;
+    padding: 20px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    background-color: rgba(255, 255, 255, 0.8);
+}
+
+.login-form input {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.login-form input:focus {
+    border-color: #333;
+}
+
+button {
+    margin-left: 50%;
+    margin-right: 50;
+    width: 60px;
+    padding: 10px;
+    background-color: #333;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #5d88f4;
+}
